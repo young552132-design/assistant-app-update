@@ -1,9 +1,9 @@
 {
- "version": "0.3.12",
- "notes": "新增订单售后申请：退货退款/仅退款任选，凭证上传，待审核可一键取消；窗口置顶与全新标题栏；账号余额下单支付后自动同步；新品试吃自动跟随平台最新一期活动；订单卡片排版优化",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.12/app-resources-0.3.12.zip",
- "sha256": "993b7056757f90f73fe1a7732a920e8a7f2e35a34e3a8c156d62a5d1279800d2",
- "size": 269336,
- "sig": "LQyntfQors7Fd46zrnU1PDBW6XKYFxrUFoTql25JrMe8o7dIq70qlwaA52Hq1oDo9J4SWC9WgZj+YEVB63lQBQ==",
- "pub_date": "2026-11-29"
+ "version": "0.3.13",
+ "notes": "活动中心升级：抽奖与免费领卡活动可一键切换最新一期；新增「一键抓口令」快速跟上福利群抽奖；全账号抽奖/领取更顺手；修复余额显示与自动抢券的细节问题；界面更清爽。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.13/app-resources-0.3.13.zip",
+ "sha256": "ffce4bd296850d0b9d5c190a70827bbaba71b8baf3c946d01beea193d0830dd7",
+ "size": 280686,
+ "sig": "Bn2rEISPedh7AzHQDSDaVjD1eatsVap7oADjjD7bYZPUR17hX3lmzNkTrUphp1Niwq+RP9enjegwcaEwTHY4CA==",
+ "pub_date": "2026-11-30"
 }
