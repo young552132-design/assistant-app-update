@@ -1,9 +1,9 @@
 {
- "version": "0.3.13",
- "notes": "活动中心升级：抽奖与免费领卡活动可一键切换最新一期；新增「一键抓口令」快速跟上福利群抽奖；全账号抽奖/领取更顺手；修复余额显示与自动抢券的细节问题；界面更清爽。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.13/app-resources-0.3.13.zip",
- "sha256": "ffce4bd296850d0b9d5c190a70827bbaba71b8baf3c946d01beea193d0830dd7",
- "size": 280686,
- "sig": "Bn2rEISPedh7AzHQDSDaVjD1eatsVap7oADjjD7bYZPUR17hX3lmzNkTrUphp1Niwq+RP9enjegwcaEwTHY4CA==",
+ "version": "0.3.14",
+ "notes": "订单新增配送信息：待收货/已完成订单可直接看到配送员姓名和手机号（点一下复制），还有送达时间、签收照片和完整配送轨迹，送没送一眼清楚；优化签收照片查看体验。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.14/app-resources-0.3.14.zip",
+ "sha256": "bdd5a6b3740404ddf482ed8f3285bc9663be196ddcdd2e5ff09dbbb9a0695de7",
+ "size": 282941,
+ "sig": "RQ2D/6q9is7iP3aoBOCZIv8gatdynDVjghR1X8IG49ADkl5An1gMCUJ9/oMbcsSlAKVmtMZgwNyjwE4t8sxHCA==",
  "pub_date": "2026-11-30"
 }
