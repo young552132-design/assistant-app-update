@@ -1,9 +1,9 @@
 {
- "version": "0.3.14",
- "notes": "订单新增配送信息：待收货/已完成订单可直接看到配送员姓名和手机号（点一下复制），还有送达时间、签收照片和完整配送轨迹，送没送一眼清楚；优化签收照片查看体验。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.14/app-resources-0.3.14.zip",
- "sha256": "bdd5a6b3740404ddf482ed8f3285bc9663be196ddcdd2e5ff09dbbb9a0695de7",
- "size": 282941,
- "sig": "RQ2D/6q9is7iP3aoBOCZIv8gatdynDVjghR1X8IG49ADkl5An1gMCUJ9/oMbcsSlAKVmtMZgwNyjwE4t8sxHCA==",
- "pub_date": "2026-11-30"
+ "version": "0.3.15",
+ "notes": "搜索大升级：不同收货地址自动匹配对应门店商品，「36克/36g」等写法都能搜到；销量/价格排序修复；商品页支持一键切换收货地址；多规格商品可选规格下单；新增商品视频下载保存（保存位置可选，没视频的商品不显示按钮）；多项细节修复更稳定。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.15/app-resources-0.3.15.zip",
+ "sha256": "565682d98230d765e22139369c49580403154d9e1e8213447d19ea6407de4cc3",
+ "size": 294241,
+ "sig": "5FvIt90yTIgdMHMZHPNNPfJuESrrbIj+QeXrn8JkhoSSveF33vwQoIL1v7KaRXK0uKogv/2sy4tTKB4nagl/Cw==",
+ "pub_date": "2026-12-01"
 }
