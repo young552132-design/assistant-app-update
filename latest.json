@@ -1,9 +1,9 @@
 {
- "version": "0.3.16",
- "notes": "修复新增/编辑地址时收货人和手机号无法输入；地址必须搜索选择真实小区，解决 APP 里地址小区栏空白只剩门牌号的问题。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.16/app-resources-0.3.16.zip",
- "sha256": "f7949332ea99b965e0850aa957f05e921d153b64ea31024afbb6673c20a4ca01",
- "size": 294566,
- "sig": "Wf+s8pz76HzE7i74gwRc+23nfbamVJ+6KanmObDVSTYXtKSO+stmcwD0JpJScitdj4y1L8ikAKA+7n/gxdJxCQ==",
+ "version": "0.3.17",
+ "notes": "修复地址保存：现在按官方App同款方式保存，收货地址在App里能完整显示小区名和门牌号；编辑旧地址会引导重新选择小区。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.17/app-resources-0.3.17.zip",
+ "sha256": "16f72b462a4645462a180606ffada75afda2bd1442833a463a0f6c1a24ef4474",
+ "size": 294995,
+ "sig": "oBbD4v0AoI9SGXLQUfttQUuH9ORoG8x3v7s1L1gMvrft6FpZ0DvpI+rirVLoQkZQbfIjOrS2lGx4W4fZ/5NZAQ==",
  "pub_date": "2026-12-01"
 }
