@@ -1,9 +1,9 @@
 {
- "version": "0.3.17",
- "notes": "修复地址保存：现在按官方App同款方式保存，收货地址在App里能完整显示小区名和门牌号；编辑旧地址会引导重新选择小区。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.17/app-resources-0.3.17.zip",
- "sha256": "16f72b462a4645462a180606ffada75afda2bd1442833a463a0f6c1a24ef4474",
- "size": 294995,
- "sig": "oBbD4v0AoI9SGXLQUfttQUuH9ORoG8x3v7s1L1gMvrft6FpZ0DvpI+rirVLoQkZQbfIjOrS2lGx4W4fZ/5NZAQ==",
+ "version": "0.3.18",
+ "notes": "修复地址门牌号显示：App 里门牌号不再重复显示小区名，只显示纯门牌号。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.18/app-resources-0.3.18.zip",
+ "sha256": "bac985d036bd6259f04283de4c7f89122095ff2c56e6264d2d5c49e7ec4f479e",
+ "size": 295100,
+ "sig": "lNrbJWTQerc2nVB/KsVUh7x4jJXTJWD8rD7nIJreYFiJxf8QzUO9bNA0xETXZkoaZ75jQMjWzAwByv/iVSapDg==",
  "pub_date": "2026-12-01"
 }
