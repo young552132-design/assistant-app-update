@@ -1,9 +1,9 @@
 {
- "version": "0.3.19",
- "notes": "修复弹窗输入问题：开启置顶时弹窗输入框点不了、要切换窗口才能输入的情况，现在打开弹窗会自动激活窗口，置顶层级也调低了。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.19/app-resources-0.3.19.zip",
- "sha256": "57fe62ea4351c3859f83d5da10755f4658e880692faf824c85a740db75412428",
- "size": 295478,
- "sig": "RaBz27alBIRYbSEO0XT6sLHp6voRG9GUfQ3IQW9YLm72TYIObWzoPGTN99g1GEfr4d/Cu3Qky4clMnh45xedAA==",
+ "version": "0.3.20",
+ "notes": "搜索商品池自动跟随你在沃尔玛App里改的默认地址；商品视频按钮在长列表里也能全部显示；多项稳定性优化。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.20/app-resources-0.3.20.zip",
+ "sha256": "3d248a618f2fa7223f667847506e32d971c612a64adf4e1bb199149127236ed9",
+ "size": 296821,
+ "sig": "2Wd2bsctm+MRyvvbmnN5KLpBK7x+SBew4d4A2QgnEW1I1zm7id8gHqWoY9jzhG1QUMJgjdkuHxLYt5zYY8qBBw==",
  "pub_date": "2026-12-01"
 }
