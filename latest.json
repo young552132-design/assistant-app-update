@@ -1,9 +1,9 @@
 {
- "version": "0.3.20",
- "notes": "搜索商品池自动跟随你在沃尔玛App里改的默认地址；商品视频按钮在长列表里也能全部显示；多项稳定性优化。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.20/app-resources-0.3.20.zip",
- "sha256": "3d248a618f2fa7223f667847506e32d971c612a64adf4e1bb199149127236ed9",
- "size": 296821,
- "sig": "2Wd2bsctm+MRyvvbmnN5KLpBK7x+SBew4d4A2QgnEW1I1zm7id8gHqWoY9jzhG1QUMJgjdkuHxLYt5zYY8qBBw==",
+ "version": "0.3.21",
+ "notes": "点商品可看详情图并一键下载保存；新人专区更新为12月最新福利商品；更新提示不再重复弹两次；多项稳定性优化。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.21/app-resources-0.3.21.zip",
+ "sha256": "e7be69e0e4c6128138ae0a361bfdd41c63620c344e989269066d6c903d42ff31",
+ "size": 299505,
+ "sig": "x6OfgC1RfpmAF1wVqIZ01w5dq3kUR6Gr3wjMHU+/6Jd9uKkaoc2cFNMLw3/BSfNd1ZOgARn6mb/zn/FjbE6nDQ==",
  "pub_date": "2026-12-01"
 }
