@@ -1,9 +1,9 @@
 {
- "version": "0.3.25",
- "notes": "账号支持一键导出和导入全部账号（含登录信息，换电脑可直接接着用）；修复售后上传凭证时部分图片无法读取的问题；多项稳定性优化。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.25/app-resources-0.3.25.zip",
- "sha256": "8c44f7d0d511122eddcc0dba45ee278073610bdc5d44974198e52b10118367fb",
- "size": 304130,
- "sig": "W0/yVTzjh5zL7Kx3UUJLqwkkDHF69JvE/Bn2RS1S6V52uLxML5tin+7d3IyeYh5PL/s4Xjv+0WzgCEZr6ejnCQ==",
+ "version": "0.3.26",
+ "notes": "新增退款售后查看入口，售后状态、进度、退款金额、门店和凭证一眼看清；账号支持一键导出导入全部账号（含登录信息，换电脑可直接接着用）；修复售后凭证部分图片无法读取的问题；多项稳定性优化。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.26/app-resources-0.3.26.zip",
+ "sha256": "7d78c019900af578f41d6dbc277c6ac7dfe13f61596547ee696d7fb4af58b45c",
+ "size": 306992,
+ "sig": "4vdkNKQXBYYtjSIRyyjWyk+RooM33trPR1vIhVDadFQX59yqObA7RJWPprKwXmdRkpxDDFmfsDLzDpnqkq18Dw==",
  "pub_date": "2026-12-02"
 }
