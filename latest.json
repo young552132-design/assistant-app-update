@@ -1,9 +1,9 @@
 {
- "version": "0.3.24",
- "notes": "修复售后上传凭证时部分图片（如 iPhone HEIC 格式）无法选取/读取的问题，改按原图兜底上传；多项稳定性优化。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.24/app-resources-0.3.24.zip",
- "sha256": "dce27824faa906768c1a228bba67ef737a683cd2c5d92880084881b5575276ee",
- "size": 301779,
- "sig": "+pSMtlmkei2PdywoBwdFhxwzMFNFMWmKoEKCIXKVit4s8hXW+0kkS0qxGf31xo2OZ31OkvfZn5nDTdbvv3ZbDw==",
+ "version": "0.3.25",
+ "notes": "账号支持一键导出和导入全部账号（含登录信息，换电脑可直接接着用）；修复售后上传凭证时部分图片无法读取的问题；多项稳定性优化。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.25/app-resources-0.3.25.zip",
+ "sha256": "8c44f7d0d511122eddcc0dba45ee278073610bdc5d44974198e52b10118367fb",
+ "size": 304130,
+ "sig": "W0/yVTzjh5zL7Kx3UUJLqwkkDHF69JvE/Bn2RS1S6V52uLxML5tin+7d3IyeYh5PL/s4Xjv+0WzgCEZr6ejnCQ==",
  "pub_date": "2026-12-02"
 }
