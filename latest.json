@@ -1,9 +1,9 @@
 {
- "version": "0.3.22",
- "notes": "修复新人试吃场次状态显示：未开抢的场次不再误显示为已抢光。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.22/app-resources-0.3.22.zip",
- "sha256": "86331cf422b55f7c633e0afa21b7f39e069683120bb60988ed31fbbf9209910f",
- "size": 299603,
- "sig": "AlAN6Aqf41WbwpuydT8DR49jnTgNq9yTtsEJoNK3xhWI82+RkN1ptBsrodtFRY2p+Tu7CJCtnlD2M2TCYnykCw==",
+ "version": "0.3.23",
+ "notes": "一键抓口令新增自动安装抓包证书：客户电脑首次使用不再抓不到活动ID；抓包过程新增实时诊断提示；多项稳定性优化。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.23/app-resources-0.3.23.zip",
+ "sha256": "7f61cf1e9dd8c7593a2cf79ec4386c5a79b1970370e293aa5cbeb7864ff2f848",
+ "size": 301241,
+ "sig": "76HZXzt7k2Z9oPpe1JhGnzLwvlQEQJv8V58/dIin3q/OE9x8EZWoycOQ3ULlTSDMMb1JhVMaxYKPwsjZYt+3Ag==",
  "pub_date": "2026-12-02"
 }
