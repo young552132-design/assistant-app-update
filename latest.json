@@ -1,9 +1,9 @@
 {
- "version": "1.0.2",
- "notes": "修复券用完后账号栏仍显示「已抽中」：快照每5分钟自动刷新、已使用状态不再被本机时间戳拦截",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.2/app-resources-1.0.2.zip",
- "sha256": "aa05a9b2be85f1c74494af6522820f110b5983450b78e697299e4c5e54c34641",
- "size": 339222,
- "sig": "BZuY49xxUFUcfkpuLQOzdRWfNtnpab9zmNcAU4KRKA/9uakExgH4bYwzP7DYWXy1b+vyVo1ApOBn9HuFYUFmAw==",
+ "version": "1.0.3",
+ "notes": "修复试吃券用完后不显示已使用：实测券用完直接从券列表消失（不是状态变化），改用券消失信号判定；13543207159真机实测通过",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.3/app-resources-1.0.3.zip",
+ "sha256": "7208f501a9617e503ace2e3c0ab5e493e149b0074307c0960337d64a82a783de",
+ "size": 339434,
+ "sig": "nYJ0Zskgv6/zeP3v0bZmmwq2x7EQ9piu1YRoxBWX2HeuyagRvBYjmxLZuP7WJm//XvKZfUxMBH5BHDIGhek5DA==",
  "pub_date": "2026-12-04"
 }
