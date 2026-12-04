@@ -1,9 +1,9 @@
 {
- "version": "0.3.43",
- "notes": "中奖状态彻底修复（含快照校准）；新增「已使用」状态显示；本版起全面启用卡密激活；抓口令诊断增强；界面优化。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.43/app-resources-0.3.43.zip",
- "sha256": "28bd4bf95bd43955cc7d0fe6cc92c0ffe38f14fb67af6e51fc1a6ded98668c4e",
- "size": 338781,
- "sig": "u5wl7YwXNa71OrAb0mzmoOkapy09OR62UmLiRN4fXwKWg7Gnnyd/QOyKl1R+LyNtqMxowC+6Ry7YwJxQ5B0OAA==",
+ "version": "1.0",
+ "notes": "正式版 1.0：中奖状态彻底修复；新增「已使用」状态显示；全面启用卡密激活；抓口令诊断增强；界面优化。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0/app-resources-1.0.zip",
+ "sha256": "14f92b596e07fca8374bd682fd46a952f0a0c398d9201b427619ef10b30153ea",
+ "size": 338779,
+ "sig": "2oBKnlvdjKQD+MlV+iAMbCOHDvDm9O1PStsUliTlGVlpjjgS1lf7NN54Cm+nD/4d84OP4dLj78iKmlJuNQu4BA==",
  "pub_date": "2026-12-04"
 }
