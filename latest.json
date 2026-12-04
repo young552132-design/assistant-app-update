@@ -1,9 +1,9 @@
 {
  "version": "0.3.43",
- "notes": "中奖状态彻底修复（含快照校准）；新增「已使用」状态：抽奖奖品/试吃券用过后账号栏和券列表显示已使用；抓口令诊断增强、打卡同步账号地址；界面细节优化。",
+ "notes": "中奖状态彻底修复（含快照校准）；新增「已使用」状态显示；本版起全面启用卡密激活；抓口令诊断增强；界面优化。",
  "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.43/app-resources-0.3.43.zip",
- "sha256": "1df6f7cb4e82f7e0e544227c02bce70fdcd2d354f1dcb6b0033cd6b87029a39c",
- "size": 336087,
- "sig": "lJcDq4FEI41DA05gGq9zsL1JGUpmrqGfWO7+Xx7QL0YuS6+FIdelISxXro/L2adh/DpAy8+d3u3dmy86dj+YCQ==",
+ "sha256": "28bd4bf95bd43955cc7d0fe6cc92c0ffe38f14fb67af6e51fc1a6ded98668c4e",
+ "size": 338781,
+ "sig": "u5wl7YwXNa71OrAb0mzmoOkapy09OR62UmLiRN4fXwKWg7Gnnyd/QOyKl1R+LyNtqMxowC+6Ry7YwJxQ5B0OAA==",
  "pub_date": "2026-12-04"
 }
