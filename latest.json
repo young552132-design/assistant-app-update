@@ -1,9 +1,9 @@
 {
- "version": "1.0.1",
- "notes": "账号备注改成显眼的浅黄标签样式（白底一眼可见）；其余同 1.0。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.1/app-resources-1.0.1.zip",
- "sha256": "7486a3ee74ae7aadb0347121dffeac51a368e47d3d3fe91ad5cd6517aa8cdd03",
- "size": 338796,
- "sig": "cPNONoXilvOqMBq8zARLZjm+CEf+Z8zVVdXiKG2boPS82EYbZnhrdSOposy0UzmzOg58q+9Tnke68dtFRhY6Ag==",
+ "version": "1.0.2",
+ "notes": "修复券用完后账号栏仍显示「已抽中」：快照每5分钟自动刷新、已使用状态不再被本机时间戳拦截",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.2/app-resources-1.0.2.zip",
+ "sha256": "aa05a9b2be85f1c74494af6522820f110b5983450b78e697299e4c5e54c34641",
+ "size": 339222,
+ "sig": "BZuY49xxUFUcfkpuLQOzdRWfNtnpab9zmNcAU4KRKA/9uakExgH4bYwzP7DYWXy1b+vyVo1ApOBn9HuFYUFmAw==",
  "pub_date": "2026-12-04"
 }
