@@ -1,9 +1,9 @@
 {
- "version": "1.0.4",
- "notes": "【问题修复】券/奖品已使用状态显示不准；商品页切tab搜索词销量排序丢失；快速切分类商品不更新、按钮串层级；常温乳品等无子分类打不开；没下单账号新人专区跳第三单；沃尔玛平台分类接口改版导致子分类商品全一样(已适配新接口)【新功能】冷冻品识别+购物车冷冻提醒；账号右键刷新此账号(抽奖/试吃/余额/购物卡)；点版本号看更新内容【界面优化】账号卡片边框更清晰；抽奖试吃状态配色适配白底",
- "url": "https://kejyqpm.top/updates/walmart/app-resources-1.0.4.zip",
- "sha256": "b09855dc6c6ca675923a908f1bdede6ed713524ca4c5097170a111356a018ba0",
- "size": 346682,
- "sig": "2fzboUrDBunMtLHew6vpWlfDE1LlWQ+ftH0NombKayYDzsRM/DtuTfwVxru/ypkH4pXiDeNmLZraoZOB4Z1CCw==",
- "pub_date": "2026-12-04"
+ "version": "1.0.5",
+ "notes": "【问题修复】\n· 一键抓口令抓到活动却提示「没抓到」——抓包期间助手自身请求被劫持导致验证失败，已修复\n【界面优化】\n· 左上角标题增加免责声明：软件仅供内部测试使用，请勿外传！",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.5/app-resources-1.0.5.zip",
+ "sha256": "2bd50ea89e7201bafa2b0a1b510a371362631d081bb9c58fbda07e8ac9153822",
+ "size": 348162,
+ "sig": "uzVfSY0fQjz2YWs9tGXIJa4SxUkfmbqBOG4v23TXmhElikazTw6XDPBcKbXpy2gPbzVQCQ2GmvQolgc1plvNBQ==",
+ "pub_date": "2026-12-05"
 }
