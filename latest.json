@@ -1,9 +1,9 @@
 {
- "version": "1.0.3",
- "notes": "修复试吃券用完后不显示已使用：实测券用完直接从券列表消失（不是状态变化），改用券消失信号判定；13543207159真机实测通过",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.3/app-resources-1.0.3.zip",
- "sha256": "7208f501a9617e503ace2e3c0ab5e493e149b0074307c0960337d64a82a783de",
- "size": 339434,
- "sig": "nYJ0Zskgv6/zeP3v0bZmmwq2x7EQ9piu1YRoxBWX2HeuyagRvBYjmxLZuP7WJm//XvKZfUxMBH5BHDIGhek5DA==",
+ "version": "1.0.4",
+ "notes": "【问题修复】券/奖品已使用状态显示不准；商品页切tab搜索词销量排序丢失；快速切分类商品不更新、按钮串层级；常温乳品等无子分类打不开；没下单账号新人专区跳第三单；沃尔玛平台分类接口改版导致子分类商品全一样(已适配新接口)【新功能】冷冻品识别+购物车冷冻提醒；账号右键刷新此账号(抽奖/试吃/余额/购物卡)；点版本号看更新内容【界面优化】账号卡片边框更清晰；抽奖试吃状态配色适配白底",
+ "url": "https://kejyqpm.top/updates/walmart/app-resources-1.0.4.zip",
+ "sha256": "b09855dc6c6ca675923a908f1bdede6ed713524ca4c5097170a111356a018ba0",
+ "size": 346682,
+ "sig": "2fzboUrDBunMtLHew6vpWlfDE1LlWQ+ftH0NombKayYDzsRM/DtuTfwVxru/ypkH4pXiDeNmLZraoZOB4Z1CCw==",
  "pub_date": "2026-12-04"
 }
