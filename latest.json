@@ -1,9 +1,9 @@
 {
- "version": "0.3.27",
- "notes": "小程序抽奖活动ID支持手动填写保存，抓不到口令也能直接用；新增退款售后查看入口，售后状态、进度、退款金额、门店和凭证一眼看清；账号支持一键导出导入全部账号（换电脑可直接接着用）；多项稳定性优化。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.27/app-resources-0.3.27.zip",
- "sha256": "19cde403c34831cf46bc884c1f7957a2f699a279d531e985eeb3550c6fcce04b",
- "size": 307274,
- "sig": "9lUOugMwsfz5sXIORM45670dtVw+UCHr6E0m28SrYqhCILaphGGiACasGiFJHbreLthQfMzzml+GuoWBXUQtBA==",
- "pub_date": "2026-12-02"
+ "version": "0.3.43",
+ "notes": "中奖状态彻底修复（含快照校准）；新增「已使用」状态：抽奖奖品/试吃券用过后账号栏和券列表显示已使用；抓口令诊断增强、打卡同步账号地址；界面细节优化。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v0.3.43/app-resources-0.3.43.zip",
+ "sha256": "1df6f7cb4e82f7e0e544227c02bce70fdcd2d354f1dcb6b0033cd6b87029a39c",
+ "size": 336087,
+ "sig": "lJcDq4FEI41DA05gGq9zsL1JGUpmrqGfWO7+Xx7QL0YuS6+FIdelISxXro/L2adh/DpAy8+d3u3dmy86dj+YCQ==",
+ "pub_date": "2026-12-04"
 }
