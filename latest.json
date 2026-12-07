@@ -1,9 +1,9 @@
 {
- "version": "1.0.5",
- "notes": "【问题修复】\n· 一键抓口令抓到活动却提示「没抓到」——抓包期间助手自身请求被劫持导致验证失败，已修复\n【界面优化】\n· 左上角标题增加免责声明：软件仅供内部测试使用，请勿外传！",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.5/app-resources-1.0.5.zip",
- "sha256": "2bd50ea89e7201bafa2b0a1b510a371362631d081bb9c58fbda07e8ac9153822",
- "size": 348162,
- "sig": "uzVfSY0fQjz2YWs9tGXIJa4SxUkfmbqBOG4v23TXmhElikazTw6XDPBcKbXpy2gPbzVQCQ2GmvQolgc1plvNBQ==",
- "pub_date": "2026-12-05"
+ "version": "1.0.6",
+ "notes": "【问题修复】\n· 修复省钱卡开通",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.6/app-resources-1.0.6.zip",
+ "sha256": "d2ad9fcd3f0d89ffce6de8332905de5cff0bf082c53ebd4c54e28a5d206d761d",
+ "size": 348171,
+ "sig": "h+w18ZqJVnzr86hn/i6Q3u2x1CDPBE87rh0bFqZgUlDfDJYllVLoIgYwJ85DBZpTLy7fRAZkiuxXfUZsap/KAQ==",
+ "pub_date": "2026-12-07"
 }
