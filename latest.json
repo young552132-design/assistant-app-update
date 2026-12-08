@@ -1,9 +1,9 @@
 {
- "version": "1.0.7",
- "notes": "【问题修复】\n· 修复省钱卡开通：补上「提交订单」一步，购物卡支付可正常完成\n【安全保护】\n· 省钱卡仍在有效期内的账号不再重复开通，避免重复扣款",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.7/app-resources-1.0.7.zip",
- "sha256": "90c5dc8baa434322ce689e60172f29639d0c55025b27a2ac1a7fd7baac35be0f",
- "size": 349113,
- "sig": "GHQd9TryZ7jTAy3bX939m8SUZdIPCT1ya56XpJc8+7tT0KUN6u8sUw+LWo6WPOTXjlWSFlLhefv3SFTexs8pCA==",
- "pub_date": "2026-12-07"
+ "version": "1.0.8",
+ "notes": "【新功能】\n· 商品卡直接显示实时库存，库存偏低自动标橙提醒（阈值可自行调整）\n【问题修复】\n· 修复部分商品库存数字显示不出来",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.8/app-resources-1.0.8.zip",
+ "sha256": "18cd901314ff75edf2af89c9ca709d9b886452f479f356eabffae0406efda159",
+ "size": 350973,
+ "sig": "k5uR49m3YtsOPrK+1CT+d/sv9bTBLZiGfm5W4pxCS5BM4XtRKaxe6S2oRAiOVsqtIXOup13g+S/XHxymvDp1AQ==",
+ "pub_date": "2026-12-09"
 }
