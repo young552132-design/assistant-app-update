@@ -1,9 +1,9 @@
 {
- "version": "1.0.8",
- "notes": "【新功能】\n· 商品卡直接显示实时库存，库存偏低自动标橙提醒（阈值可自行调整）\n【问题修复】\n· 修复部分商品库存数字显示不出来",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.8/app-resources-1.0.8.zip",
- "sha256": "18cd901314ff75edf2af89c9ca709d9b886452f479f356eabffae0406efda159",
- "size": 350973,
- "sig": "k5uR49m3YtsOPrK+1CT+d/sv9bTBLZiGfm5W4pxCS5BM4XtRKaxe6S2oRAiOVsqtIXOup13g+S/XHxymvDp1AQ==",
+ "version": "1.0.9",
+ "notes": "【新功能】\n· 顶栏新增消息通知：商品下架/失效自动提醒，红点提示、一键已读\n【问题修复】\n· 新品试吃恢复显示当天全部场次（含已结束场次灰显），与小程序一致",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.9/app-resources-1.0.9.zip",
+ "sha256": "6937eec8846dc694e98caefdadcecca50bbc38f6ee173f976242c4ee1e21dbd4",
+ "size": 353162,
+ "sig": "XbjR6hgvq582K2Kv1ICBvApa3UWvoLPPJEMgWZZ4N6enpw/mGrncfyTibHVt7BemAk/MJ8for4Y9z+4RvxCpBA==",
  "pub_date": "2026-12-09"
 }
