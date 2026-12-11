@@ -1,9 +1,9 @@
 {
- "version": "1.0.9",
- "notes": "【新功能】\n· 顶栏新增消息通知：商品下架/失效自动提醒，红点提示、一键已读\n【问题修复】\n· 新品试吃恢复显示当天全部场次（含已结束场次灰显），与小程序一致",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.9/app-resources-1.0.9.zip",
- "sha256": "6937eec8846dc694e98caefdadcecca50bbc38f6ee173f976242c4ee1e21dbd4",
- "size": 353162,
- "sig": "XbjR6hgvq582K2Kv1ICBvApa3UWvoLPPJEMgWZZ4N6enpw/mGrncfyTibHVt7BemAk/MJ8for4Y9z+4RvxCpBA==",
- "pub_date": "2026-12-09"
+ "version": "1.0.10",
+ "notes": "· 更新冷藏冷冻标注\n· 试吃提前10开抢",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.10/app-resources-1.0.10.zip",
+ "sha256": "05d043fd0611cfc026112e13f832e5cd84a7582ad73e9e4afd443c6a285de789",
+ "size": 355204,
+ "sig": "1W+/MDn3ep0OxIWB7jhRVsqj4GOJh0soh+y5ORMsW0k0q1QL1VFn7PfAxN/S0KWe/HnmSt2BmkHjZq56IjakCA==",
+ "pub_date": "2026-12-11"
 }
