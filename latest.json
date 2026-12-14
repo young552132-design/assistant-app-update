@@ -1,9 +1,9 @@
 {
- "version": "1.0.11",
- "notes": "· 试吃提前10分钟开抢，一个号抢到其他号继续抢\n· 抽奖改成间隔自动抽，可设5分钟或1~60分钟随机，没次数自动停\n· 商品加「新品」标注，和冷藏冷冻分开显示，平台不标了自动消失\n· 商品为空显示当前门店并可一键重新同步，加载更多点击有反馈",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.11/app-resources-1.0.11.zip",
- "sha256": "408c9c654a58022cbd633a86dca45259289de4601dae054546d5b8cee3717c96",
- "size": 360172,
- "sig": "gy0fK8rMXF4hvP5BB8Mf1jTV/zS9XG3qHlM9Yl3h/Cym20iVO8t2mdvX6nxNosaCo1cWVzqPDzjbbYqhErAMAg==",
- "pub_date": "2026-12-13"
+ "version": "1.0.12",
+ "notes": "· 修复打开助手先白屏，界面渲染完成后再显示\n· 新增「邀好友得购物卡」活动区，口令、邀请和火花值独立统计\n· 间隔抽改成按账号顺序抽，没中/不符合就下一个，中奖才暂停并继续后续账号\n· 抽奖日志显示账号和中奖/未中/跳过结果，支持一键清空；隔夜休眠后会自动补跑\n· 修复试吃显示旧券金额、活动按钮冲突，优化场次与商品标题排版\n· 修复新人专区把省钱卡/购物卡订单算成第一单的问题",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.12/app-resources-1.0.12.zip",
+ "sha256": "81497053c1a2d009aa8eb205a3081ea8cf50a7bda88ba235b7d6d400a7ecc860",
+ "size": 368219,
+ "sig": "T7gU3dOt7Hx/GDlxUJoTGkA5/FGyVXQEfOAmmeSzP1o9oioGrKczNDfBVsudCPOY2hrqp/ewwrPyLluuEjJ8Dg==",
+ "pub_date": "2026-12-14"
 }
