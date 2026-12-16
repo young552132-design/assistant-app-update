@@ -1,9 +1,9 @@
 {
- "version": "1.0.13",
- "notes": "· 新品试吃支持提前 10 分钟试领，平台未开放时会在开场复核当前账号，错过整点且仍有余券时可补查。\n· 试吃提交前重新核对活动、场次和面额，避免领错券。\n· 新增明日试吃券预领入口、领券时间记录和更多适用商品，实际领取以平台为准。\n· 修复抽奖把“谢谢参与”显示为中奖的问题，并纠正旧记录。\n· 新增购物卡邀请口令入口，修正邀请统计和新人活动进度。\n· 分批加载商品价格和库存，修复商品遗漏及库存误报。\n· 修复购物车数量、金额、勾选状态和切换账号后的刷新问题。\n· 改进优惠券识别、自动用券及商品券与运费券的组合使用。\n· 修复门店与收货地址不同步的问题，加强金额核对并防止重复下单。\n· 分开处理多笔订单的购物卡支付，付款结果不明确时提示查单。\n· 订单长截图生成前核对订单号，修复部分文件名异常。\n· 改进账号状态核验，新增本机加密备份。\n· 账号异常提示旁新增「重新登录」按钮，自动填入该账号手机号，重登后自动刷新核验。\n· 简化激活窗口，隐藏授权服务器地址和本机设备码。\n· 加强更新包校验和异常回退，减少敏感信息写入日志。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.13/app-resources-1.0.13.zip",
- "sha256": "42c0c940ae6c8244debf0929e83ca15a8d5801668229d5157d6113198c5064d2",
- "size": 382581,
- "sig": "CpSK3BHiVt9/k8JwUw/n31XVCdDHyymJF/NnKKL1Ad235B0yOKPnDQsBDcUWIZ25hbsJJUQYXu325tJ+Q4Z4Cg==",
+ "version": "1.0.14",
+ "notes": "· 新品试吃每场新增「👤 本号抢券」按钮：只给当前账号抢这一场，点一次只发一次请求，不动其他账号。\n· 新增「🕰 旧版抢券」按钮：按旧版 1.0.11 的方式提交，用于平台只认旧活动 ID 的场次，实际到账券面额以「我的奖品」为准。\n· 试吃区不再显示「领券回执」那一段。\n· 修复抓到新口令/换活动后，账号栏「已抽中」要重启助手才更新的问题。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.14/app-resources-1.0.14.zip",
+ "sha256": "cf92bf61c085f36636c016bc6df4b47d90bca73af08aee48bb380116c091b7b6",
+ "size": 384290,
+ "sig": "bnlNFJ9BXJnJ816g0zKwYTYuQzcjtTKCBw2FUmyJgEFjlIWrbXSOKDW3d3x0E8WwETHmvhxV8iPPnJW2RaRpAw==",
  "pub_date": "2026-12-16"
 }
