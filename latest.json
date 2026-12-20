@@ -1,9 +1,9 @@
 {
- "version": "1.0.14",
- "notes": "· 新品试吃每场新增「👤 本号抢券」按钮：只给当前账号抢这一场，点一次只发一次请求，不动其他账号。\n· 新增「🕰 旧版抢券」按钮：按旧版 1.0.11 的方式提交，用于平台只认旧活动 ID 的场次，实际到账券面额以「我的奖品」为准。\n· 试吃区不再显示「领券回执」那一段。\n· 修复抓到新口令/换活动后，账号栏「已抽中」要重启助手才更新的问题。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.14/app-resources-1.0.14.zip",
- "sha256": "cf92bf61c085f36636c016bc6df4b47d90bca73af08aee48bb380116c091b7b6",
- "size": 384290,
- "sig": "bnlNFJ9BXJnJ816g0zKwYTYuQzcjtTKCBw2FUmyJgEFjlIWrbXSOKDW3d3x0E8WwETHmvhxV8iPPnJW2RaRpAw==",
- "pub_date": "2026-12-16"
+ "version": "1.0.16",
+ "notes": "新品试吃\n· 新增活动一、活动二切换，自动获取最新活动及场次。\n· 支持两个活动同时勾选、预约和自动抢券。\n· 恢复开场前10分钟试领，整点自动再次核对。\n· 新增自动抢状态显示，直观查看已勾选的活动和时间。\n· 账号栏分两行显示两个活动的领券状态。\n· 支持本账号领取和全账号领取。\n· 修复不同门店、活动及券面额匹配错误的问题。\n· 修复部分账号已领券导致其他账号不抢券的问题。\n· 优化活动切换速度，精简领取界面及冗余提示。\n\n小程序抽奖\n· 修复固定间隔和随机间隔抽奖异常。\n· 修复抽奖结果重复统计及剩余次数显示错误。\n\n账号与订单\n· 新增分组购物卡余额汇总，支持单独及分组刷新。\n· 支持通过商品名称跨账号搜索订单，最新订单优先显示。\n· 修复账号信息未获取成功时误提示重新登录的问题。\n\n软件优化\n· 优化软件更新及重启机制，自动等待正在处理的任务完成。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.16/app-resources-1.0.16.zip",
+ "sha256": "51fcf59724a6cdfcab7e30b94d91b6ca5c8ea5651ff99f8201126a6a7ff813df",
+ "size": 409498,
+ "pub_date": "2026-12-20",
+ "sig": "TC3yPMoonB6zee3IRfLeu0y8u0+MdFtAjrpak8exdoJXdsgHVYqtNmmVs9wIuRjzy4quYfHcmSXR8x0Et+lfBw=="
 }
