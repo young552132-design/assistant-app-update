@@ -1,9 +1,9 @@
 {
- "version": "1.0.16",
- "notes": "新品试吃\n· 新增活动一、活动二切换，自动获取最新活动及场次。\n· 支持两个活动同时勾选、预约和自动抢券。\n· 恢复开场前10分钟试领，整点自动再次核对。\n· 新增自动抢状态显示，直观查看已勾选的活动和时间。\n· 账号栏分两行显示两个活动的领券状态。\n· 支持本账号领取和全账号领取。\n· 修复不同门店、活动及券面额匹配错误的问题。\n· 修复部分账号已领券导致其他账号不抢券的问题。\n· 优化活动切换速度，精简领取界面及冗余提示。\n\n小程序抽奖\n· 修复固定间隔和随机间隔抽奖异常。\n· 修复抽奖结果重复统计及剩余次数显示错误。\n\n账号与订单\n· 新增分组购物卡余额汇总，支持单独及分组刷新。\n· 支持通过商品名称跨账号搜索订单，最新订单优先显示。\n· 修复账号信息未获取成功时误提示重新登录的问题。\n\n软件优化\n· 优化软件更新及重启机制，自动等待正在处理的任务完成。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.16/app-resources-1.0.16.zip",
- "sha256": "51fcf59724a6cdfcab7e30b94d91b6ca5c8ea5651ff99f8201126a6a7ff813df",
- "size": 409498,
+ "version": "1.0.17",
+ "notes": "· 修复部分用户打开新品试吃时，活动一或活动二误显示“暂无当日场次”的问题。\n· 活动一、活动二加载后可秒切，刷新时也能先查看已加载的场次。\n· 勾选场次即开启自动抢，提前 10 分钟试领、整点再抢，点击“全场自动抢”可同时开启两个活动。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.17/app-resources-1.0.17.zip",
+ "sha256": "ab1589eaa9873f92095d8aa0bccb05d6d58346b722a62a303d9e311ed34a9ac7",
+ "size": 411439,
  "pub_date": "2026-12-20",
- "sig": "TC3yPMoonB6zee3IRfLeu0y8u0+MdFtAjrpak8exdoJXdsgHVYqtNmmVs9wIuRjzy4quYfHcmSXR8x0Et+lfBw=="
+ "sig": "7Jdw1rwUglehvdB6kKXIMNyhkAdX43dp3tY47fhHm7cwUXNQhEdcT+cAtjh05LSJQfkdij77XG0weBeuLi0qDQ=="
 }
