@@ -1,9 +1,9 @@
 {
- "version": "1.0.18",
- "notes": "· 优化账号切换速度，连续切换多个账号更流畅。\n· 修复右键刷新账号失败、账号状态更新不及时的问题。\n· 修复优惠券用完后仍显示已领取的问题，并区分已使用、已过期和待核实状态。\n· 取消每分钟自动刷新，改为订单变化或活动领取成功后刷新。\n· 修复优惠券较多时查询结果不完整的问题。\n· 修复部分新品试吃活动和明日场次不显示的问题。\n· 优化活动一和活动二的场次匹配，避免切换后显示错场。\n· 减少后台查询对前台操作的影响，提升软件响应速度。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.18/app-resources-1.0.18.zip",
- "sha256": "ecb700ffa222e0fbfe1379a54f01a1802c50bd9cd9bbf076622db443b892d3a4",
- "size": 415336,
- "pub_date": "2026-12-22",
- "sig": "jPbMtWYcfSN+GZFMyBW+w9cB0Xw0R7NuY/RvGOH+8bXqGbmnY0TZjOUhMfFUqqXRxVfXzDl2zlS780E326XQAQ=="
+ "version": "1.0.19",
+ "notes": "· 修复单个账号需要确认隐私条款时，整轮间隔抽奖停止的问题。\n· 固定间隔和随机间隔抽奖都会跳过待确认的账号，同一次任务中不再重复尝试。\n· 抽奖日志会显示跳过原因和待确认的账号数量。\n· 优化抽奖进度记录，中奖后下一轮从下一个账号继续。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.19/app-resources-1.0.19.zip",
+ "sha256": "0660dc382433951c133bc6d3a3bf3e3bc798a20e24d37c7d63f718f3ab2b8707",
+ "size": 415783,
+ "pub_date": "2026-12-24",
+ "sig": "Q3TVnPhZ/MxC0DMtwGHICSOXuyALVqvVYfLAtl+8RxSPZo2dNPZznGvfOWrkj7GBH6gnMsVQZnOefmWB9kMvAw=="
 }
