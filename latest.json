@@ -1,9 +1,9 @@
 {
- "version": "1.0.19",
- "notes": "· 修复单个账号需要确认隐私条款时，整轮间隔抽奖停止的问题。\n· 固定间隔和随机间隔抽奖都会跳过待确认的账号，同一次任务中不再重复尝试。\n· 抽奖日志会显示跳过原因和待确认的账号数量。\n· 优化抽奖进度记录，中奖后下一轮从下一个账号继续。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.19/app-resources-1.0.19.zip",
- "sha256": "0660dc382433951c133bc6d3a3bf3e3bc798a20e24d37c7d63f718f3ab2b8707",
- "size": 415783,
+ "version": "1.0.20",
+ "notes": "· 小程序抽奖支持按分组操作。\n· 新品试吃支持按分组操作。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.20/app-resources-1.0.20.zip",
+ "sha256": "d9e7a6b7b33dc0e58743f7047631dd8302fc8b11f89accf2d3b31cc09e5980d9",
+ "size": 418384,
  "pub_date": "2026-12-24",
- "sig": "Q3TVnPhZ/MxC0DMtwGHICSOXuyALVqvVYfLAtl+8RxSPZo2dNPZznGvfOWrkj7GBH6gnMsVQZnOefmWB9kMvAw=="
+ "sig": "QRfgE+LG3/qfWWplk9wDBbKfUtyf74aitIEb4ReIYfSByFXjsHOt9tTraVuxk/cZcfM22IAZ3fp0UlY/oQScDQ=="
 }
