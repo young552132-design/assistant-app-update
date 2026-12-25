@@ -1,9 +1,9 @@
 {
- "version": "1.0.21",
- "notes": "· 切换账号后，当前账号不再自动置顶，同一省钱卡到期日内的顺序保持不变。\n· 当前账号新增醒目的蓝色边框、浅蓝底色和白色对勾，选中状态更清晰。\n· 小程序抽奖支持多选参与分组，可同时对多个分组进行连抽或间隔抽奖。\n· 新品试吃支持多选参与分组，可同时为多个分组批量领券或自动抢券。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.21/app-resources-1.0.21.zip",
- "sha256": "a419200efa08561d629e4002005a326c45712a96c36a4710a2c1c37ceb14a91d",
- "size": 420313,
- "pub_date": "2026-12-24",
- "sig": "rvdTiw7woIMM0t/BdtRc3gq5jUXN++1iVDyi5RcWplIbzM6TD1AeatqHP0RdapIioH5FaHAwR+0ZfO3v8FjRBA=="
+ "version": "1.0.22",
+ "notes": "· 新品试吃两项活动同场开放时，符合条件的账号可在同一轮分别尝试领取两张券。\n· 批量领取和自动抢券会核对每个账号已保存的收货地址，减少只查默认门店造成的漏领。\n· 活动一和活动二分别记录试领及整点领取结果，已领一项不再影响另一项。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.22/app-resources-1.0.22.zip",
+ "sha256": "2972830faa04009dece52b7574bbe87096f46e5fc0abca31e13f4e833db50651",
+ "size": 421558,
+ "pub_date": "2026-12-25",
+ "sig": "BWn+j6zvbLOS9qJ9dBO+qNuAxLwvE4DWsSE6gMqlUqNeBsnst9aHiDvwEZ5m/kxDJTGY9G5s5wkCcPD9fmH9Bg=="
 }
