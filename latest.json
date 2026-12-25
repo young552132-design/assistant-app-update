@@ -1,9 +1,9 @@
 {
- "version": "1.0.22",
- "notes": "· 新品试吃两项活动同场开放时，符合条件的账号可在同一轮分别尝试领取两张券。\n· 批量领取和自动抢券会核对每个账号已保存的收货地址，减少只查默认门店造成的漏领。\n· 活动一和活动二分别记录试领及整点领取结果，已领一项不再影响另一项。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.22/app-resources-1.0.22.zip",
- "sha256": "2972830faa04009dece52b7574bbe87096f46e5fc0abca31e13f4e833db50651",
- "size": 421558,
+ "version": "1.0.23",
+ "notes": "· 新品试吃支持按分组一键补地址，自动使用各账号自己的手机号，补齐后可直接领券。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.23/app-resources-1.0.23.zip",
+ "sha256": "e7e7dc35d9e1278219010d989f5aa1b0e63db9ebb7681a6eb7081e833c3e025b",
+ "size": 426025,
  "pub_date": "2026-12-25",
- "sig": "BWn+j6zvbLOS9qJ9dBO+qNuAxLwvE4DWsSE6gMqlUqNeBsnst9aHiDvwEZ5m/kxDJTGY9G5s5wkCcPD9fmH9Bg=="
+ "sig": "XcAJJgLMwgZ0jzcsCF2+XW5a2oSeT9cthQ0Qc/b9A7YdUjyjKvlh81aX17PWbkfyznAw5IqqCZhsiRKkRpmmDg=="
 }
