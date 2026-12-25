@@ -1,9 +1,9 @@
 {
- "version": "1.0.23",
- "notes": "· 新品试吃支持按分组一键补地址，自动使用各账号自己的手机号，补齐后可直接领券。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.23/app-resources-1.0.23.zip",
- "sha256": "e7e7dc35d9e1278219010d989f5aa1b0e63db9ebb7681a6eb7081e833c3e025b",
- "size": 426025,
+ "version": "1.0.24",
+ "notes": "· 修复新品试吃补地址后默认收货地址错乱的问题。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.24/app-resources-1.0.24.zip",
+ "sha256": "bb35059676f2ad2ba635c9683aef3eac725735858285427beb792fb6a454cbc8",
+ "size": 426860,
  "pub_date": "2026-12-25",
- "sig": "XcAJJgLMwgZ0jzcsCF2+XW5a2oSeT9cthQ0Qc/b9A7YdUjyjKvlh81aX17PWbkfyznAw5IqqCZhsiRKkRpmmDg=="
+ "sig": "aUqKf57YX/j7sbvwI2q74yUtUKkm5Mex7zVwarQRKktZRfb8FRdTN+yvgEJd3avWys5GTin6mxc3mXyIBvLoDA=="
 }
