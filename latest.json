@@ -1,9 +1,9 @@
 {
- "version": "1.0.24",
- "notes": "· 修复新品试吃补地址后默认收货地址错乱的问题。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.24/app-resources-1.0.24.zip",
- "sha256": "bb35059676f2ad2ba635c9683aef3eac725735858285427beb792fb6a454cbc8",
- "size": 426860,
- "pub_date": "2026-12-25",
- "sig": "aUqKf57YX/j7sbvwI2q74yUtUKkm5Mex7zVwarQRKktZRfb8FRdTN+yvgEJd3avWys5GTin6mxc3mXyIBvLoDA=="
+ "version": "1.0.25",
+ "notes": "· 修复一键抓口令影响微信小程序加载的问题，在电脑版微信打开抽奖页即可自动识别活动 ID。\n· 已结束的活动也能查看名称、编号和日期，且不会覆盖当前活动。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.25/app-resources-1.0.25.zip",
+ "sha256": "5bace1e42a64adc9abac8e49f556fdf61a300ffc0f7ec22034e3dbfc909a71ee",
+ "size": 420468,
+ "pub_date": "2026-12-28",
+ "sig": "pt1LiqY+HUchsPVaIWcSu0zFy3rW/dbYsT+g16hCXZI5bPV/jgJ6w/xQXBNEjfHLaEIou/TaiFxABz5cT5RCDw=="
 }
