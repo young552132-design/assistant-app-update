@@ -1,9 +1,9 @@
 {
- "version": "1.0.25",
- "notes": "· 修复一键抓口令影响微信小程序加载的问题，在电脑版微信打开抽奖页即可自动识别活动 ID。\n· 已结束的活动也能查看名称、编号和日期，且不会覆盖当前活动。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.25/app-resources-1.0.25.zip",
- "sha256": "5bace1e42a64adc9abac8e49f556fdf61a300ffc0f7ec22034e3dbfc909a71ee",
- "size": 420468,
- "pub_date": "2026-12-28",
- "sig": "pt1LiqY+HUchsPVaIWcSu0zFy3rW/dbYsT+g16hCXZI5bPV/jgJ6w/xQXBNEjfHLaEIou/TaiFxABz5cT5RCDw=="
+ "version": "1.0.26",
+ "notes": "· 修复搜索和分类列表中部分缺货商品不显示的问题，缺货商品现会标明「暂时缺货」。\n· 优化账号切换后的商品加载速度，优先显示当前门店的商品、价格和库存。",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.26/app-resources-1.0.26.zip",
+ "sha256": "f5b2eb0091d911e45d158aa3ca1da1d2a70996f4a038fb1d09855be8c62bbba3",
+ "size": 422916,
+ "pub_date": "2026-12-29",
+ "sig": "93bnV+NVTNKYI5ZJ5ABEp36R5mRpwq6S3rxh232HIi/ESu6Qi6ydqu0xv4ofwyPxMybKMAYsOKs0wgOF2lgeDQ=="
 }
