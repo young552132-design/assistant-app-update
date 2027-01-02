@@ -1,9 +1,9 @@
 {
- "version": "1.0.28",
- "notes": "· 新增「每日签到·九宫格抽奖」APP 活动：一键签到/打卡/抽奖/评价，全账号独立按钮，30 分钟自动循环\n· 一键评价自动配商品图（15字+晒图，审核通过后计抽奖次数）\n· 手动评价：手写评语、本地上传图片、一键生成产品相关评语\n· 新增「我的奖品」「查看审核」查询面板\n· 任务进度与抽奖状态在活动面板直接显示\n· 更新链路加固：更新中断自动恢复、校验强化",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.28/app-resources-1.0.28.zip",
- "sha256": "d8d235d0ee4cc12de22af9937021133d944772e4a30855daae26db9ade283011",
- "size": 448384,
- "sig": "XV7qBs4oVdNDUM4vQtCcA4UrESaBgc7AlCf6Lg2NdvI3CCEWrCmbtAbS+jAO4D9iqbDjtu6VjHxrnaz4hgq2DA==",
+ "version": "1.0.29",
+ "notes": "· 修复「查看审核」弹窗：星级误用点赞数导致星星刷屏撑爆弹窗，改为固定五星 + 布局防溢出",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.29/app-resources-1.0.29.zip",
+ "sha256": "f6bfa2ad624d06deb0e7c8b79def941a6ab9053995a15775547033fc1f0c35bb",
+ "size": 448504,
+ "sig": "d3McD4N7pxxT9nPZPHbEbvb01K4HCGe+emm09YGebetWJ/y21BRfEVXD2J0E3sXWBD8Ya0bxOsUCCMUvmT8NBQ==",
  "pub_date": "2027-01-02"
 }
