@@ -1,9 +1,9 @@
 {
- "version": "1.0.27",
- "notes": "· 修复选择购物卡支付后无法直接输入密码、重复点击会清空密码的问题。\n· 加快首次打开商品页和切换账号后的加载速度，优先显示首屏商品图片、价格和库存。",
- "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.27/app-resources-1.0.27.zip",
- "sha256": "49c4e2dfcf3115366540ee7686b517896b0380428eaf44e033f7adcb5eaa744d",
- "size": 425092,
- "pub_date": "2026-12-29",
- "sig": "pD0XAWuHu3jpS93aO8LcQFbiKnX0Rw0RRUuOI9IsXIq8HPV6IuJWAOatsdKSKW5mRHcpz21Nu1aGZinRkLQ4Ag=="
+ "version": "1.0.28",
+ "notes": "· 新增「每日签到·九宫格抽奖」APP 活动：一键签到/打卡/抽奖/评价，全账号独立按钮，30 分钟自动循环\n· 一键评价自动配商品图（15字+晒图，审核通过后计抽奖次数）\n· 手动评价：手写评语、本地上传图片、一键生成产品相关评语\n· 新增「我的奖品」「查看审核」查询面板\n· 任务进度与抽奖状态在活动面板直接显示\n· 更新链路加固：更新中断自动恢复、校验强化",
+ "url": "https://github.com/young552132-design/assistant-app-update/releases/download/v1.0.28/app-resources-1.0.28.zip",
+ "sha256": "d8d235d0ee4cc12de22af9937021133d944772e4a30855daae26db9ade283011",
+ "size": 448384,
+ "sig": "XV7qBs4oVdNDUM4vQtCcA4UrESaBgc7AlCf6Lg2NdvI3CCEWrCmbtAbS+jAO4D9iqbDjtu6VjHxrnaz4hgq2DA==",
+ "pub_date": "2027-01-02"
 }
